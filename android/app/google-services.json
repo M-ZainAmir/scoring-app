@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451430679250",
+    "project_id": "scoring-app-ac35a",
+    "storage_bucket": "scoring-app-ac35a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451430679250:android:339749ea689791eb4f230b",
+        "android_client_info": {
+          "package_name": "com.example.live_scoring_app_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD305tqL0Lb_XgeEi6oeParLdKWvuS10yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
